@@ -1,0 +1,219 @@
+{
+  "name": "The Lantern Pop Short Drama Paywall & AI Transparency Index (Q4 2026)",
+  "publisher": "Lantern Pop",
+  "license": "CC-BY-4.0",
+  "url": "https://lanternpop.com/essays/short-drama-paywall-ai-index-q4-2026/",
+  "generatedDate": "2026-12-19",
+  "statsSnapshotDate": "2026-12-19",
+  "totals": {
+    "trackedDramas": 445,
+    "activeDramas": 401,
+    "platformListings": 447,
+    "activeWithVerifiedEpisodes": 400,
+    "avgActiveEpisodes": 51.7,
+    "medianActiveEpisodes": 51,
+    "freePaywallVerifiedListings": 349,
+    "avgFreeEpisodes": 8.4,
+    "medianFreeEpisodes": 8,
+    "avgFreeSharePct": 17.7,
+    "removedListings": 44
+  },
+  "byPlatform": {
+    "GoodShort": {
+      "trackedTitles": 170,
+      "activeTitles": 169,
+      "removedPages": 1,
+      "removalRatePct": 0.6,
+      "medianEpisodes": 53,
+      "avgEpisodes": 51.3,
+      "freeVerifiedCount": 166,
+      "avgFreeEpisodes": 7.6,
+      "medianFreeEpisodes": 7,
+      "avgFreeSharePct": 15
+    },
+    "ReelShort": {
+      "trackedTitles": 120,
+      "activeTitles": 109,
+      "removedPages": 11,
+      "removalRatePct": 9.2,
+      "medianEpisodes": 57,
+      "avgEpisodes": 56.6,
+      "freeVerifiedCount": 117,
+      "avgFreeEpisodes": 9.9,
+      "medianFreeEpisodes": 10,
+      "avgFreeSharePct": 19.4
+    },
+    "DramaBox": {
+      "trackedTitles": 85,
+      "activeTitles": 84,
+      "removedPages": 1,
+      "removalRatePct": 1.2,
+      "medianEpisodes": 50,
+      "avgEpisodes": 48.6,
+      "freeVerifiedCount": 5,
+      "avgFreeEpisodes": 9,
+      "medianFreeEpisodes": 9,
+      "avgFreeSharePct": 20
+    },
+    "ShortMax": {
+      "trackedTitles": 72,
+      "activeTitles": 41,
+      "removedPages": 31,
+      "removalRatePct": 43.1,
+      "medianEpisodes": 40,
+      "avgEpisodes": 46.7,
+      "freeVerifiedCount": 61,
+      "avgFreeEpisodes": 7.9,
+      "medianFreeEpisodes": 8,
+      "avgFreeSharePct": 21.8
+    }
+  },
+  "byProduction": {
+    "unknown": {
+      "titles": 299,
+      "avgEpisodes": 48.1,
+      "medianEpisodes": 50,
+      "avgFreeEpisodes": 7.5
+    },
+    "live-action": {
+      "titles": 70,
+      "avgEpisodes": 60.2,
+      "medianEpisodes": 63,
+      "avgFreeEpisodes": 10.4
+    },
+    "ai": {
+      "titles": 58,
+      "avgEpisodes": 48,
+      "medianEpisodes": 50,
+      "avgFreeEpisodes": 9.3
+    },
+    "mixed": {
+      "titles": 18,
+      "avgEpisodes": 60.1,
+      "medianEpisodes": 60,
+      "avgFreeEpisodes": 8.9
+    }
+  },
+  "reelshortProductionBreakdown": {
+    "ai": 51,
+    "live-action": 69,
+    "mixed": 0,
+    "unknown": 0
+  },
+  "reelshortViewsByProduction": {
+    "ai": {
+      "sampleSize": 46,
+      "medianReads": 26337547,
+      "avgReads": 62930424
+    },
+    "live-action": {
+      "sampleSize": 60,
+      "medianReads": 28562929.5,
+      "avgReads": 73513683
+    }
+  },
+  "topGenres": [
+    [
+      "Romance",
+      246
+    ],
+    [
+      "Fantasy",
+      109
+    ],
+    [
+      "Drama",
+      107
+    ],
+    [
+      "Urban",
+      61
+    ],
+    [
+      "Action",
+      28
+    ],
+    [
+      "Revenge",
+      20
+    ],
+    [
+      "Werewolf",
+      19
+    ],
+    [
+      "LGBTQ",
+      16
+    ],
+    [
+      "Comedy",
+      12
+    ],
+    [
+      "Crime",
+      11
+    ]
+  ],
+  "topTropes": [
+    [
+      "revenge",
+      117
+    ],
+    [
+      "hidden identity",
+      67
+    ],
+    [
+      "mafia",
+      57
+    ],
+    [
+      "strong female lead",
+      48
+    ],
+    [
+      "second chance",
+      46
+    ],
+    [
+      "betrayal",
+      44
+    ],
+    [
+      "counterattack",
+      40
+    ],
+    [
+      "billionaire",
+      35
+    ],
+    [
+      "underdog rise",
+      33
+    ],
+    [
+      "forbidden love",
+      29
+    ],
+    [
+      "regret",
+      26
+    ],
+    [
+      "werewolf",
+      25
+    ],
+    [
+      "secret identity",
+      24
+    ],
+    [
+      "comeback",
+      24
+    ],
+    [
+      "divorce",
+      22
+    ]
+  ]
+}

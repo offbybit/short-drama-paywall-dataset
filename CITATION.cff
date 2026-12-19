@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis, please cite it as below."
+type: dataset
+title: "The Lantern Pop Short Drama Paywall & AI Transparency Index (Q4 2026)"
+authors:
+  - name: "Lantern Pop Editorial Team"
+version: "2026-12-19"
+date-released: "2026-12-19"
+license: "CC-BY-4.0"
+url: "https://lanternpop.com/essays/short-drama-paywall-ai-index-q4-2026/"
+keywords:
+  - "short dramas"
+  - "vertical dramas"
+  - "micro-dramas"
+  - "ReelShort"
+  - "GoodShort"
+  - "DramaBox"
+  - "ShortMax"
+  - "paywall analysis"
+  - "AI transparency"
+preferred-citation:
+  type: report
+  authors:
+    - name: "Lantern Pop Editorial Team"
+  title: "The Lantern Pop Short Drama Paywall & AI Transparency Index (Q4 2026)"
+  year: 2026
+  url: "https://lanternpop.com/essays/short-drama-paywall-ai-index-q4-2026/"

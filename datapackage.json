@@ -1,0 +1,122 @@
+{
+  "profile": "tabular-data-package",
+  "name": "short-drama-paywall-ai-index-q4-2026",
+  "title": "The Lantern Pop Short Drama Paywall & AI Transparency Index (Q4 2026)",
+  "version": "2026-12-19",
+  "homepage": "https://lanternpop.com/essays/short-drama-paywall-ai-index-q4-2026/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lantern Pop Open Data Hub",
+      "path": "https://lanternpop.com/data/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "titles_q4_2026",
+      "path": "2026-q4-paywall-ai/data/titles_q4_2026.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Stable lowercase dataset row key identifying the title across snapshots."
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Official English drama title as shown on the licensed platform page."
+          },
+          {
+            "name": "app",
+            "type": "string",
+            "description": "Licensed vertical short-drama platform (ReelShort, GoodShort, DramaBox, or ShortMax).",
+            "constraints": {
+              "enum": [
+                "ReelShort",
+                "GoodShort",
+                "DramaBox",
+                "ShortMax"
+              ]
+            }
+          },
+          {
+            "name": "episodes",
+            "type": "integer",
+            "description": "Total published episode count read directly from the official platform web listing (blank if undisclosed)."
+          },
+          {
+            "name": "freeEpisodes",
+            "type": "integer",
+            "description": "Count of free opening episodes unlocked before the paywall on the live official web listing (blank if undisclosed on web)."
+          },
+          {
+            "name": "freePct",
+            "type": "number",
+            "description": "Percentage of total episodes unlocked for free (freeEpisodes / episodes * 100, rounded to 1 decimal place)."
+          },
+          {
+            "name": "production",
+            "type": "string",
+            "description": "Official production disclosure (live-action, ai, or mixed only when explicitly stated by the platform; otherwise unknown).",
+            "constraints": {
+              "enum": [
+                "live-action",
+                "ai",
+                "mixed",
+                "unknown"
+              ]
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Series completion status when explicitly published by the platform (completed or ongoing; blank if omitted)."
+          },
+          {
+            "name": "pageGone",
+            "type": "boolean",
+            "description": "True when our re-check observed the official drama web page returning HTTP 404 or redirecting to the platform homepage."
+          },
+          {
+            "name": "platformViews",
+            "type": "integer",
+            "description": "App-specific public play/view counter from the 2026-12-19 snapshot (blank if unavailable; never compare raw counts across different apps)."
+          },
+          {
+            "name": "genres",
+            "type": "string",
+            "description": "Pipe-delimited normalized genres assigned to the title (e.g., Romance|Mafia|Drama)."
+          },
+          {
+            "name": "tropes",
+            "type": "string",
+            "description": "Pipe-delimited normalized lowercase story tropes (e.g., revenge|hidden identity|mafia)."
+          },
+          {
+            "name": "publishedDate",
+            "type": "date",
+            "description": "Date (YYYY-MM-DD) the title was verified and cataloged in this index."
+          }
+        ]
+      }
+    },
+    {
+      "name": "summary_q4_2026",
+      "path": "2026-q4-paywall-ai/data/summary_q4_2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}
